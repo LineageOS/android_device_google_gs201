@@ -18,5 +18,6 @@ public class BootCompletedReceiver extends BroadcastReceiver {
         Log.d(TAG, "Received boot completed intent");
         EuiccDisabler.enableOrDisableEuicc(context);
         MediaShellDockBinder.init(context);
+        DockSetupStarter.init(context);
     }
 }

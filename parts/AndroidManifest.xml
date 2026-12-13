@@ -16,6 +16,12 @@
         <package android:name="com.google.android.apps.mediashell" />
     </queries>
 
+    <!-- Normally defined by SettingsGoogle; DockSetup and Google Home need it for dock setup. -->
+    <permission
+        android:name="com.google.android.settings.setup.dock.RUN_DOCK_SETUP"
+        android:protectionLevel="signature|privileged|knownSigner"
+        android:knownCerts="@array/dock_setup_known_certs" />
+
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
     <uses-sdk
