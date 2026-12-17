@@ -374,7 +374,6 @@ PRODUCT_PACKAGES += \
     PixelConfigOverlay2021 \
     PixelConfigOverlayCommon \
     PixelConnectivityOverlay2023_midyear \
-    PixelNfcOverlayCommon \
     PixelTetheringOverlay2021 \
     SettingsGoogleOverlayProductGs201 \
     SettingsProviderOverlayProductGs201 \
