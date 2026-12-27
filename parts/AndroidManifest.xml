@@ -14,6 +14,9 @@
         <package android:name="com.google.android.euicc" />
         <package android:name="com.google.euiccpixel" />
         <package android:name="com.google.android.apps.mediashell" />
+        <package android:name="com.google.android.apps.pixel.nowplaying" />
+        <package android:name="com.google.android.googlequicksearchbox" />
+        <package android:name="com.android.vending" />
     </queries>
 
     <!-- Normally defined by SettingsGoogle; DockSetup and Google Home need it for dock setup. -->
